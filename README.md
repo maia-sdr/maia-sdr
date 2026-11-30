@@ -39,6 +39,18 @@ illustrated by the following screenshots.
 For each pull request, a firmware image is also built. The bot adds a comment to
 the pull request with a link to the firmware when it is ready.
 
+## Third party firmware images
+
+Support for some other SDR hardware is provided by forks and third party
+firmware images. Because these images are maintained by others, their features,
+up-to-dateness, and quality might vary. A list of these third party images is
+given here to help potential users find if there is support for their
+hardware. If you want to add an image to the list, just send a pull request.
+
+- [AntSDR E310 and E200](https://github.com/maia-sdr/antsdr-fw-patch)
+
+- [PUZHI PZSDR P201Pro / P203Pro, and OpenSource SDRLab 7020 / PlutoSky R2](https://github.com/GlassOnTin/plutosdr-fw)
+
 ## Support
 
 Support for Maia SDR is handled through
